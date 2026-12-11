@@ -1,0 +1,143 @@
+﻿<%@ Master Language="VB" CodeFile="MasterPage.master.vb" Inherits="MasterPage" %>
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="cc1" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" >
+<head runat="server">
+    <title>Página sin título</title>
+	<link rel="shortcut icon" type="image/ico" href="~/img/icono/favicon.png">
+    <link href="css/styles.css" rel="stylesheet" type="text/css" />
+</head>
+<body bgcolor="darkgray">
+    <form id="form1" runat="server">
+        <div style="background-color: darkgray; background-image: none;">
+            <table border="0" cellpadding="0" cellspacing="0" style="width: 100%; height: 100%">
+                <tr>
+                    <td colspan="1" style="font-size: 8pt; width: 21840px; height: 78px;">
+                    </td>
+                    <td colspan="4" style="background-color: transparent">
+                        <table style="background-image: url(img/banners/BANNERRR.jpg); width: 100%; background-repeat: repeat-x;
+                            height: 100%; background-color: white">
+                            <tr>
+                                <td style="width: 58px; text-align: left" rowspan="2">
+                                    <asp:Image ID="Image1" runat="server" Height="83px" ImageUrl="~/img/banners/logobc1.png"
+                                        Width="104px" /><span style="font-size: 24pt; color: #f8f8ff"></span></td>
+                                <td style="text-align: left; width: 2032px;" rowspan="2">
+                                    <span style="font-size: 24pt"><span style="vertical-align: bottom; color: ghostwhite">
+                                        &nbsp;<span><span><span style="color: black"><span style="color: black"><asp:Label
+                                            ID="Lbl_NombreEmpresa" runat="server" Visible="False"></asp:Label>
+                                            &nbsp;<asp:Label ID="Lbl_IdEmpresa" runat="server" Width="1px" 
+                                        Visible="False"></asp:Label><br />
+                                        </span>
+                                        <span style="font-size: 16pt; vertical-align: middle;">&nbsp;<span style="color: beige">
+                                            <span style="color: whitesmoke">Sistema
+                                            de Producciòn</span></span></span></span></span></span></span></span></td>
+                                <td style="width: 199px; height: 14px">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="width: 199px; height: 1px">
+                                    <span style="font-size: 12pt">&nbsp;<div style="width: 396px; height: 14px; font-size: 12pt; vertical-align: middle;">
+                                        Bienvenido:
+                                        <asp:Label ID="Lblusuario" runat="server" Font-Size="12pt" ForeColor="White" Width="266px" Height="19px"></asp:Label>
+                                        <asp:LinkButton ID="LinkButton1" runat="server" Font-Size="10pt" ForeColor="MidnightBlue" CausesValidation="False">Cerrar</asp:LinkButton></div>
+                                    </span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="3" rowspan="2" style="background-color: transparent; height: 1px;">
+                                </td>
+                            </tr>
+                            <tr>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="1" style="font-size: 5pt; vertical-align: top; width: 21840px; height: 5px;
+                        background-color: gray">
+                    </td>
+                    <td colspan="1" style="font-size: 5pt; vertical-align: top; width: 32515px; height: 5px;
+                        background-color: dimgray">
+                        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                        &nbsp;
+                    </td>
+                    <td colspan="3" style="font-size: 5pt; vertical-align: top; height: 5px; background-color: dimgray">
+                    </td>
+                </tr>
+                <tr>
+                    <td style="vertical-align: top; width: 21840px; height: 1px; background-color: gray;
+                        text-align: center">
+                    </td>
+                    <td style="vertical-align: top; background-color: gray;
+                        text-align: left; height: 100%;" colspan="3" rowspan="2">
+                        <span style="color: white; vertical-align: top;">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+                            &nbsp; MENU SISTEMAS</span><asp:ScriptManager ID="ScriptManager1" runat="server">
+                        </asp:ScriptManager>
+                        <asp:UpdatePanel ID="UpdatePanel1" runat="server" >
+                            <ContentTemplate>
+                                <asp:TreeView ID="TreeView1" runat="server" Height="192px" ImageSet="Arrows" Style="text-align: left"
+                                    Width="256px">
+                                    <ParentNodeStyle Font-Bold="False" />
+                                    <HoverNodeStyle Font-Underline="True" ForeColor="#5555DD" />
+                                    <SelectedNodeStyle Font-Underline="True" ForeColor="#5555DD" HorizontalPadding="0px"
+                                        VerticalPadding="0px" />
+                                    <NodeStyle Font-Names="Tahoma" Font-Size="10pt" ForeColor="Black" HorizontalPadding="5px"
+                                        NodeSpacing="0px" VerticalPadding="0px" />
+                                </asp:TreeView>
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                                <br />
+                            </ContentTemplate>
+                        </asp:UpdatePanel>
+                    </td>
+                    <td style="width: 100%; background-color: white; text-align: center; font-family: Times New Roman;" rowspan="2">
+                        &nbsp;<asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                        &nbsp; &nbsp;&nbsp;</td>
+                </tr>
+                <tr style="font-family: Times New Roman">
+                    <td style="vertical-align: top; width: 21840px; height: 253px; background-color: gray;
+                        text-align: center">
+                    </td>
+                </tr>
+                <tr style="font-family: Times New Roman">
+                    <td style="vertical-align: top; width: 21840px; background-color: gray; text-align: center; height: 38px;">
+                    </td>
+                    <td style="vertical-align: top; width: 32515px; text-align: center; height: 38px;">
+                    </td>
+                    <td style="vertical-align: top; width: 3567px; text-align: left; height: 38px;">
+                        &nbsp; &nbsp;&nbsp;
+                        <br />
+                    </td>
+                    <td style="vertical-align: top; width: 53px; background-color: gray; height: 38px;">
+                    </td>
+                    <td style="width: 95%; background-color: white; text-align: center; height: 38px;">
+                    </td>
+                </tr>
+            </table>
+            <br />
+            <br />
+            &nbsp;<br />
+            <br />
+        </div>
+    </form>
+</body>
+</html>
